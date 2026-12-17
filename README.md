@@ -1,6 +1,12 @@
 # Proof pack: LLM-as-a-judge after NER (16–17.12.2026)
 
 Recompute every number of the article without access to a single clinical record.
+Article: https://claude.ai/artifact/5zG1FhGbH7ruLA2mF79yz2 (English and Ukrainian).
+
+Language: code and documentation are in English; the synthetic records, the policy prompt and the canary values are in
+Ukrainian on purpose, because the judges are tested on Ukrainian clinical text (labels such as `ПАЦІЄНТ` are the
+placeholder types the de-identifier writes).
+
 Status: published 2026-12-17. Code: MIT; data and synthetic set: CC BY 4.0 (see `LICENSE`).
 
 ## What is inside

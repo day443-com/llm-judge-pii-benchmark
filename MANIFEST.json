@@ -9,6 +9,10 @@
   "judge_bench": "temperature 0, JSON output, chunks 6000 chars / 300 overlap, 8-bit KV cache, gpt-oss reasoning low"
  },
  "files": {
+  ".gitattributes": {
+   "sha256": "53294066f322a3f001b93a4e6eb259b9295b35c3601d8e414ce5dd51e1412b35",
+   "bytes": 79
+  },
   "bench/judge_bench.py": {
    "sha256": "ad604e3fe473a10f6707773d15df883458cb6f8c0c8de1cf3c957eabf77a7180",
    "bytes": 11373
@@ -402,8 +406,8 @@
    "bytes": 1716
   },
   "README.md": {
-   "sha256": "89bbecf9415b12d28f7a36b1d333c0e7b6f6fa22a1c7731e925dc17637eaa74f",
-   "bytes": 5069
+   "sha256": "1f6963bd0243a64378551345f25b34ad9539d0f63abd9de663a727c785bacc23",
+   "bytes": 5439
   },
   "scan_pii.py": {
    "sha256": "f0841ca842cfe2bde8c5bf4a67ed62f92b6b11c58dc2ed095db26d90c7505c36",
