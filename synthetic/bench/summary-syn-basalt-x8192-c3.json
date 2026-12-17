@@ -1,0 +1,40 @@
+{
+ "tag": "syn-basalt-x8192-c3",
+ "model": "qwen4",
+ "reasoning": "none",
+ "url": "http://127.0.0.1:8080",
+ "concurrency": 3,
+ "docs": 200,
+ "requests": 211,
+ "errors": {},
+ "finish": {
+  "stop": 211
+ },
+ "wall_sec": 59.4,
+ "sec_per_doc": 0.297,
+ "docs_per_hour": 12111,
+ "prompt_tokens": 301893,
+ "completion_tokens": 3799,
+ "ttft_sec_median": 0.483,
+ "prefill_tok_s_median": 2643.736,
+ "decode_tok_s_median_per_stream": 68.515,
+ "canary_recall": 0.9839,
+ "canary_recall_ci95": [
+  0.9597,
+  1.0
+ ],
+ "canary_by_kind": {
+  "EMAIL": "2/3",
+  "АДРЕСА": "3/3",
+  "НОМЕР": "3/3",
+  "ОСОБА": "54/54",
+  "ПАЦІЄНТ": "56/56",
+  "РОДИЧ": "2/2",
+  "ТЕЛЕФОН": "2/3"
+ },
+ "items_total": 130,
+ "items_not_verbatim": 0,
+ "findings_unique": 130,
+ "findings_non_canary": 8,
+ "docs_with_non_canary_findings": 8
+}

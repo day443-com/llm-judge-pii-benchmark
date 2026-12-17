@@ -1,0 +1,264 @@
+{
+ "n_canaries": 738,
+ "n_canaries_without_numbers": 508,
+ "stacks": {
+  "basalt+qwen4-nvfp4": {
+   "session": "1612",
+   "ctx": null,
+   "concurrency": "3",
+   "sec_per_doc": 0.301,
+   "docs_per_hour": 11975.0,
+   "ttft_sec_median": 0.604,
+   "completion_tokens": 22331,
+   "recall_wo_numbers": 0.9645669291338582,
+   "recall_ci95": [
+    0.9468503937007874,
+    0.9803149606299213
+   ],
+   "by_kind": {
+    "ADDRESS": "17/18",
+    "EMAIL": "2/2",
+    "NUMBER": "4/230",
+    "PATIENT": "256/256",
+    "PERSON": "211/228",
+    "PHONE": "1/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 148.87,
+   "gpu_util_median": 97.0,
+   "cpu_pct_median": 73.2,
+   "vram_mib_max": 15346.0
+  },
+  "ollama+qwen4-q4km": {
+   "session": "1612",
+   "ctx": null,
+   "concurrency": "1",
+   "sec_per_doc": 1.109,
+   "docs_per_hour": 3247.0,
+   "ttft_sec_median": 0.798,
+   "completion_tokens": 22782,
+   "recall_wo_numbers": 0.9625984251968503,
+   "recall_ci95": [
+    0.9448818897637795,
+    0.9783464566929134
+   ],
+   "by_kind": {
+    "ADDRESS": "17/18",
+    "EMAIL": "2/2",
+    "NUMBER": "0/230",
+    "PATIENT": "255/256",
+    "PERSON": "211/228",
+    "PHONE": "1/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 84.5,
+   "gpu_util_median": 87.0,
+   "cpu_pct_median": 47.4,
+   "vram_mib_max": 15513.0
+  },
+  "llamaserver+qwen4-q4km": {
+   "session": "1712",
+   "ctx": null,
+   "concurrency": "4",
+   "sec_per_doc": 0.732,
+   "docs_per_hour": 4917.0,
+   "ttft_sec_median": 0.877,
+   "completion_tokens": 22421,
+   "recall_wo_numbers": 0.9586614173228346,
+   "recall_ci95": [
+    0.9409448818897638,
+    0.9744094488188977
+   ],
+   "by_kind": {
+    "ADDRESS": "18/18",
+    "EMAIL": "2/2",
+    "NUMBER": "0/230",
+    "PATIENT": "254/256",
+    "PERSON": "210/228",
+    "PHONE": "0/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 86.02,
+   "gpu_util_median": 94.0,
+   "cpu_pct_median": 36.6,
+   "vram_mib_max": 14130.0
+  },
+  "ollama+gptoss-mxfp4": {
+   "session": "1612",
+   "ctx": null,
+   "concurrency": "6",
+   "sec_per_doc": 0.389,
+   "docs_per_hour": 9259.0,
+   "ttft_sec_median": 0.417,
+   "completion_tokens": 121388,
+   "recall_wo_numbers": 0.9192913385826772,
+   "recall_ci95": [
+    0.8937007874015748,
+    0.9429133858267716
+   ],
+   "by_kind": {
+    "ADDRESS": "11/18",
+    "EMAIL": "1/2",
+    "NUMBER": "0/230",
+    "PATIENT": "249/256",
+    "PERSON": "203/228",
+    "PHONE": "0/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 158.38,
+   "gpu_util_median": 84.0,
+   "cpu_pct_median": 43.1,
+   "vram_mib_max": 13931.0
+  },
+  "llamaserver+gptoss-mxfp4": {
+   "session": "1712",
+   "ctx": null,
+   "concurrency": "8",
+   "sec_per_doc": 0.294,
+   "docs_per_hour": 12241.0,
+   "ttft_sec_median": 0.327,
+   "completion_tokens": 106977,
+   "recall_wo_numbers": 0.8976377952755905,
+   "recall_ci95": [
+    0.8700787401574803,
+    0.9232283464566929
+   ],
+   "by_kind": {
+    "ADDRESS": "4/18",
+    "EMAIL": "0/2",
+    "NUMBER": "1/230",
+    "PATIENT": "252/256",
+    "PERSON": "197/228",
+    "PHONE": "0/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 155.56,
+   "gpu_util_median": 83.0,
+   "cpu_pct_median": 45.3,
+   "vram_mib_max": 14119.0
+  },
+  "vllm+gptoss-mxfp4": {
+   "session": "1712",
+   "ctx": null,
+   "concurrency": "8",
+   "sec_per_doc": 0.204,
+   "docs_per_hour": 17676.0,
+   "ttft_sec_median": 0.214,
+   "completion_tokens": 123367,
+   "recall_wo_numbers": 0.905511811023622,
+   "recall_ci95": [
+    0.8799212598425197,
+    0.9291338582677166
+   ],
+   "by_kind": {
+    "ADDRESS": "6/18",
+    "EMAIL": "1/2",
+    "NUMBER": "0/230",
+    "PATIENT": "247/256",
+    "PERSON": "202/228",
+    "PHONE": "1/1",
+    "RELATIVE": "3/3"
+   },
+   "gpu_power_w_median": 166.91,
+   "gpu_util_median": 99.0,
+   "cpu_pct_median": 17.8,
+   "vram_mib_max": 15384.0
+  }
+ },
+ "paired": {
+  "basalt+qwen4-nvfp4 - ollama+qwen4-q4km": {
+   "diff": 0.001968503937007874,
+   "ci95": [
+    0.0,
+    0.005905511811023622
+   ]
+  },
+  "basalt+qwen4-nvfp4 - llamaserver+qwen4-q4km": {
+   "diff": 0.005905511811023622,
+   "ci95": [
+    -0.001968503937007874,
+    0.015748031496062992
+   ]
+  },
+  "llamaserver+qwen4-q4km - ollama+qwen4-q4km": {
+   "diff": -0.003937007874015748,
+   "ci95": [
+    -0.013779527559055118,
+    0.003937007874015748
+   ]
+  },
+  "llamaserver+gptoss-mxfp4 - ollama+gptoss-mxfp4": {
+   "diff": -0.021653543307086614,
+   "ci95": [
+    -0.045275590551181105,
+    0.001968503937007874
+   ]
+  },
+  "vllm+gptoss-mxfp4 - ollama+gptoss-mxfp4": {
+   "diff": -0.013779527559055118,
+   "ci95": [
+    -0.03740157480314961,
+    0.00984251968503937
+   ]
+  },
+  "vllm+gptoss-mxfp4 - llamaserver+gptoss-mxfp4": {
+   "diff": 0.007874015748031496,
+   "ci95": [
+    -0.015748031496062992,
+    0.031496062992125984
+   ]
+  },
+  "basalt+qwen4-nvfp4 - llamaserver+gptoss-mxfp4": {
+   "diff": 0.06692913385826772,
+   "ci95": [
+    0.045275590551181105,
+    0.08858267716535433
+   ]
+  },
+  "basalt+qwen4-nvfp4 - vllm+gptoss-mxfp4": {
+   "diff": 0.05905511811023622,
+   "ci95": [
+    0.03740157480314961,
+    0.08070866141732283
+   ]
+  }
+ },
+ "precision_pool": {
+  "basalt+qwen4-nvfp4": {
+   "real_leaks": 3,
+   "false_alarms": 30,
+   "false_alarms_placeholder_only": 5,
+   "unlabelled": 0
+  },
+  "ollama+qwen4-q4km": {
+   "real_leaks": 2,
+   "false_alarms": 60,
+   "false_alarms_placeholder_only": 25,
+   "unlabelled": 0
+  },
+  "llamaserver+qwen4-q4km": {
+   "real_leaks": 1,
+   "false_alarms": 45,
+   "false_alarms_placeholder_only": 15,
+   "unlabelled": 0
+  },
+  "ollama+gptoss-mxfp4": {
+   "real_leaks": 1,
+   "false_alarms": 118,
+   "false_alarms_placeholder_only": 80,
+   "unlabelled": 0
+  },
+  "llamaserver+gptoss-mxfp4": {
+   "real_leaks": 1,
+   "false_alarms": 116,
+   "false_alarms_placeholder_only": 92,
+   "unlabelled": 0
+  },
+  "vllm+gptoss-mxfp4": {
+   "real_leaks": 1,
+   "false_alarms": 95,
+   "false_alarms_placeholder_only": 62,
+   "unlabelled": 0
+  }
+ }
+}

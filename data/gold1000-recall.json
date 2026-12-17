@@ -1,0 +1,56 @@
+{
+ "docs": 120,
+ "docs_with_gold": 97,
+ "runs": {
+  "basalt-c1": {
+   "recall": 0.9958,
+   "ci95": [
+    0.9892,
+    1.0
+   ],
+   "items": 942,
+   "not_verbatim": 11
+  },
+  "qwen4o-gold-c1": {
+   "recall": 0.9938,
+   "ci95": [
+    0.9859,
+    1.0
+   ],
+   "items": 986,
+   "not_verbatim": 12
+  },
+  "gptoss-gold-c1": {
+   "recall": 0.9148,
+   "ci95": [
+    0.8099,
+    0.9843
+   ],
+   "items": 840,
+   "not_verbatim": 14
+  }
+ },
+ "paired": {
+  "qwen4o-gold-c1 - basalt-c1": {
+   "diff": -0.0021,
+   "ci95": [
+    -0.007,
+    0.0
+   ]
+  },
+  "gptoss-gold-c1 - basalt-c1": {
+   "diff": -0.0811,
+   "ci95": [
+    -0.1862,
+    -0.0118
+   ]
+  },
+  "gptoss-gold-c1 - qwen4o-gold-c1": {
+   "diff": -0.079,
+   "ci95": [
+    -0.1847,
+    -0.0098
+   ]
+  }
+ }
+}
