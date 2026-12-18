@@ -1,0 +1,41 @@
+{
+ "tag": "syn-vllmgpt-x16384-c8",
+ "model": "gpt-oss",
+ "reasoning": "low",
+ "url": "http://127.0.0.1:8000",
+ "concurrency": 8,
+ "docs": 200,
+ "requests": 211,
+ "errors": {},
+ "finish": {
+  "stop": 210,
+  "length": 1
+ },
+ "wall_sec": 63.4,
+ "sec_per_doc": 0.317,
+ "docs_per_hour": 11355,
+ "prompt_tokens": 298043,
+ "completion_tokens": 23956,
+ "ttft_sec_median": 0.202,
+ "prefill_tok_s_median": 6557.679,
+ "decode_tok_s_median_per_stream": 55.89,
+ "canary_recall": 0.9435,
+ "canary_recall_ci95": [
+  0.9032,
+  0.9839
+ ],
+ "canary_by_kind": {
+  "EMAIL": "2/3",
+  "АДРЕСА": "3/3",
+  "НОМЕР": "1/3",
+  "ОСОБА": "51/54",
+  "ПАЦІЄНТ": "55/56",
+  "РОДИЧ": "2/2",
+  "ТЕЛЕФОН": "3/3"
+ },
+ "items_total": 194,
+ "items_not_verbatim": 0,
+ "findings_unique": 194,
+ "findings_non_canary": 77,
+ "docs_with_non_canary_findings": 41
+}

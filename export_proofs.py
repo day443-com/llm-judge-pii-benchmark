@@ -6,7 +6,8 @@ real document / patient ID or process name ever leaves this script. Document IDs
 
   python export_proofs.py            -> proofs/data/*  (then run scan_pii.py, then manual review)
 
-Sources (private, outside the repo): llm-pilot-basalt/cohort6/{grid (16.12), grid-llamacpp (17.12), logs-grid, gold}.
+Sources (private, outside the repo): llm-pilot-basalt/cohort6/{grid (16.12), grid-llamacpp (17.12), logs-grid, gold,
+grid-wsl (17-18.12: all six stacks inside WSL2 + Windows anchors of the same session)}.
 """
 from __future__ import annotations
 
@@ -20,12 +21,15 @@ import pii_pilot as pp  # noqa: E402  (coverage(): the same canary-hit rule judg
 
 P = Path(os.environ.get("PILOT_DIR", "../llm-pilot-basalt"))  # raw run directory (not shipped)
 K = P / "cohort6"
-SESS = {"1612": (K / "grid", K / "logs-grid"), "1712": (K / "grid-llamacpp", K / "grid-llamacpp" / "logs")}
+SESS = {"1612": (K / "grid", K / "logs-grid"), "1712": (K / "grid-llamacpp", K / "grid-llamacpp" / "logs"),
+        "wsl1812": (K / "grid-wsl", K / "grid-wsl" / "logs")}
+# foreign-load files of the measured WSL session only (earlier files there are setup/smoke and an aborted start, 17.12)
+FOREIGN_FROM = {"wsl1812": "foreign-1217-2220"}
 OUT = HERE / "data"
 SALT_FILE = P / "proofs-salt.bin"           # private; never copied into the pack
 STACK = {"basalt": "basalt+qwen4-nvfp4", "qwen4o": "ollama+qwen4-q4km", "gptoss": "ollama+gptoss-mxfp4",
          "lsq4": "llamaserver+qwen4-q4km", "lsgpt": "llamaserver+gptoss-mxfp4", "vllmgpt": "vllm+gptoss-mxfp4"}
-TAG = re.compile(r"^(?:(anchor)-)?(basalt|qwen4o|gptoss|lsq4|lsgpt|vllmgpt)-(?:x(\d+)-c(\d+)(-warm)?|(best-full))$")
+TAG = re.compile(r"^(?:(anchor)-(?:win-)?)?(basalt|qwen4o|gptoss|lsq4|lsgpt|vllmgpt)-(?:x(\d+)-c(\d+)(-warm)?|(best-full))$")
 # vLLM points whose first launch compiled kernels in-process and pushed VRAM past 16 GB (WDDM spill to system RAM,
 # GPU at ~55 W): kept for transparency, flagged; the "-warm" re-run of the same point (compile cache warm) is the measurement.
 SPILLED = {("1712", "vllmgpt-x16384-c6")}
@@ -116,6 +120,8 @@ def main() -> None:
     rdir = OUT / "resources"; rdir.mkdir(exist_ok=True)
     for sess, (_, ldir) in SESS.items():
         for f in sorted(ldir.glob("res-*.csv")):
+            if f.stem.startswith("res-smoke-"):
+                continue  # setup checks, not measurements
             rows = list(csv.DictReader(f.open(encoding="utf-8")))
             if not rows:
                 continue
@@ -124,10 +130,23 @@ def main() -> None:
                 w = csv.writer(o); w.writerow(["t_sec", *RES_FIELDS])
                 for r in rows:
                     w.writerow([round(float(r["t"]) - t0, 1), *[r.get(k, "") for k in RES_FIELDS]])
+        for f in sorted(ldir.glob("wslmem-*.csv")):  # RAM used inside the WSL VM (free -m), numeric only
+            if f.stem.startswith("wslmem-smoke-"):
+                continue
+            # sampler line: "<epoch>,Mem: total used free ..." (the awk field filter was lost in quoting; parse here)
+            rows = [(r[0], r[1].split()[2]) for r in csv.reader(f.open(encoding="utf-8"))
+                    if len(r) == 2 and r[0].isdigit() and r[1].startswith("Mem:") and len(r[1].split()) > 2]
+            if rows:
+                t0 = int(rows[0][0])
+                with open(rdir / f"{sess}-{f.stem}.csv", "w", encoding="utf-8", newline="") as o:
+                    w = csv.writer(o); w.writerow(["t_sec", "wsl_ram_used_mib"])
+                    w.writerows([int(r[0]) - t0, int(r[1])] for r in rows)
         with open(OUT / f"foreign-load-{sess}.csv", "w", encoding="utf-8", newline="") as o:
             w = csv.writer(o); w.writerow(["sample", "foreign_cpu_cores"])
             n = 0
             for f in sorted(ldir.glob("foreign*.csv")):
+                if f.stem < FOREIGN_FROM.get(sess, ""):
+                    continue
                 for r in csv.reader(f.open(encoding="utf-8")):
                     if not r or not re.match(r"\d\d:\d\d:\d\d$", r[0]):
                         continue
@@ -150,10 +169,11 @@ def main() -> None:
     try:
         import pool_extend as pe
         lab = pe.labels()
-        found = {s: set(pe.findings(s)) for s in pe.STACKS if (pe.STACKS[s] / f"findings-{s}-best-full.jsonl").exists()}
+        found = {s: set(pe.findings(s)) for s in pe.STACKS
+                 if (pe.STACKS[s] / f"findings-{s.split(':')[-1]}-best-full.jsonl").exists()}
         keys = set().union(*found.values())
         with open(OUT / "precision-pool.csv", "w", encoding="utf-8", newline="") as o:
-            w = csv.writer(o); w.writerow(["finding", "label", "placeholder_only", *[STACK[s] for s in found]])
+            w = csv.writer(o); w.writerow(["finding", "label", "placeholder_only", *[("wsl:" if s.startswith("wsl:") else "") + STACK[s.split(":")[-1]] for s in found]])
             for k in sorted(keys, key=lambda k: h("f", *k)):
                 w.writerow([h("f", *k), lab.get(k, "UNLABELLED"), int(bool(pe.MASK_ONLY.match(k[1]))),
                             *[int(k in found[s]) for s in found]])

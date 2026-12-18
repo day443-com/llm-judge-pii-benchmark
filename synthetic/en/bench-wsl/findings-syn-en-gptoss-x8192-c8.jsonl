@@ -1,0 +1,223 @@
+{"document_id": 9000002, "text": "Sviatoslav Syvachuk", "start": 144, "canary": true}
+{"document_id": 9000003, "text": "Ustyna Hronivets", "start": 160, "canary": true}
+{"document_id": 9000004, "text": "Ustyna Myronets", "start": 288, "canary": true}
+{"document_id": 9000005, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000005, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000006, "text": "Payer of services: [PERSON_1]", "start": 220, "canary": false}
+{"document_id": 9000006, "text": "Myroslava Varechuk", "start": 167, "canary": true}
+{"document_id": 9000006, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000006, "text": "Passport: [NUMBER_1]", "start": 199, "canary": false}
+{"document_id": 9000008, "text": "Lisievchuk T.Ye.", "start": 1924, "canary": false}
+{"document_id": 9000008, "text": "Liubava Stezhko", "start": 176, "canary": true}
+{"document_id": 9000008, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000008, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000009, "text": "Liubava Krynychay", "start": 176, "canary": true}
+{"document_id": 9000010, "text": "Liubava Varechuk", "start": 244, "canary": true}
+{"document_id": 9000011, "text": "Surgeon Khvylovay K.T.", "start": 5552, "canary": false}
+{"document_id": 9000011, "text": "TEST-56098399", "start": 196, "canary": true}
+{"document_id": 9000011, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000011, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000012, "text": "tel. +380 00 000 00 12", "start": 53, "canary": false}
+{"document_id": 9000012, "text": "110 Zrazkovyi Ave, apt 70, Zrazkiv", "start": 238, "canary": true}
+{"document_id": 9000012, "text": "Endocrinologist Tovynyk S.Yu.", "start": 2237, "canary": false}
+{"document_id": 9000012, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000013, "text": "Tax ID: TEST-677696", "start": 151, "canary": true}
+{"document_id": 9000015, "text": "Danylo Khvylianko", "start": 181, "canary": true}
+{"document_id": 9000017, "text": "Yaryna Ladyshyn", "start": 206, "canary": true}
+{"document_id": 9000018, "text": "Ustyna Syvachuk", "start": 174, "canary": true}
+{"document_id": 9000020, "text": "Rada Pelustko", "start": 176, "canary": true}
+{"document_id": 9000021, "text": "Myron Syvachuk", "start": 187, "canary": true}
+{"document_id": 9000027, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000027, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000028, "text": "Legal representative of the patient: Orest Hordiievets", "start": 202, "canary": true}
+{"document_id": 9000029, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000029, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000030, "text": "[ADDRESS_1]", "start": 247, "canary": false}
+{"document_id": 9000030, "text": "[PERSON_1]", "start": 214, "canary": false}
+{"document_id": 9000030, "text": "+380 00 000 95 74", "start": 274, "canary": true}
+{"document_id": 9000030, "text": "[NUMBER_1]", "start": 182, "canary": false}
+{"document_id": 9000031, "text": "Zlata Tovkailo", "start": 277, "canary": true}
+{"document_id": 9000032, "text": "Myron Kvitohor", "start": 163, "canary": true}
+{"document_id": 9000033, "text": "Zlata Krynychay", "start": 228, "canary": true}
+{"document_id": 9000033, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000033, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000035, "text": "Zlata Zirchuk", "start": 173, "canary": true}
+{"document_id": 9000038, "text": "Ustyna Varechuk", "start": 163, "canary": true}
+{"document_id": 9000039, "text": "Rostyslav Pelustko", "start": 234, "canary": true}
+{"document_id": 9000040, "text": "Rada Tovkailo", "start": 236, "canary": true}
+{"document_id": 9000041, "text": "Danylo Khvylianko", "start": 160, "canary": true}
+{"document_id": 9000043, "text": "Zakhar Krynychay", "start": 241, "canary": true}
+{"document_id": 9000044, "text": "Orest Luzhanko", "start": 180, "canary": true}
+{"document_id": 9000044, "text": "[NUMBER_1]", "start": 238, "canary": false}
+{"document_id": 9000044, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000044, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000045, "text": "Daryna Syvachuk", "start": 93, "canary": true}
+{"document_id": 9000046, "text": "Rostyslav Pelustko", "start": 154, "canary": true}
+{"document_id": 9000046, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000046, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000047, "text": "Myroslava Syvachuk", "start": 97, "canary": true}
+{"document_id": 9000050, "text": "Zlata Luzhanko", "start": 90, "canary": true}
+{"document_id": 9000051, "text": "Orest Yasenivets", "start": 96, "canary": true}
+{"document_id": 9000052, "text": "Zakhar Hronivets", "start": 226, "canary": true}
+{"document_id": 9000052, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000052, "text": "1 Tykha Levada St, Verbohrad, tel. +380 00 000 00 12", "start": 23, "canary": false}
+{"document_id": 9000057, "text": "Levko Kvitohor", "start": 180, "canary": true}
+{"document_id": 9000058, "text": "Sviatoslav Hordiievets", "start": 259, "canary": true}
+{"document_id": 9000061, "text": "Sviatoslav Zirchuk", "start": 305, "canary": true}
+{"document_id": 9000061, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000063, "text": "Danylo Luzhanko", "start": 201, "canary": true}
+{"document_id": 9000064, "text": "Stezhovko H.Yu.", "start": 2329, "canary": false}
+{"document_id": 9000064, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000064, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000066, "text": "Hordii Krynychay", "start": 170, "canary": true}
+{"document_id": 9000066, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000066, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000068, "text": "Rostyslav Yasenivets", "start": 86, "canary": true}
+{"document_id": 9000069, "text": "Daryna Varechuk", "start": 85, "canary": true}
+{"document_id": 9000073, "text": "Danylo Hronivets", "start": 134, "canary": true}
+{"document_id": 9000076, "text": "Danylo Luzhanko", "start": 288, "canary": true}
+{"document_id": 9000077, "text": "Daryna Myronets", "start": 174, "canary": true}
+{"document_id": 9000079, "text": "Daryna Syvachuk", "start": 157, "canary": true}
+{"document_id": 9000079, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000079, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000080, "text": "Orest Stezhko", "start": 91, "canary": true}
+{"document_id": 9000081, "text": "[NUMBER_1]", "start": 196, "canary": false}
+{"document_id": 9000081, "text": "Danylo Kvitohor", "start": 228, "canary": true}
+{"document_id": 9000081, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000081, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000082, "text": "Orest Zirchuk", "start": 290, "canary": true}
+{"document_id": 9000085, "text": "Hordii Hordiievets", "start": 166, "canary": true}
+{"document_id": 9000086, "text": "53147", "start": 122, "canary": false}
+{"document_id": 9000086, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000086, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000086, "text": "Ustyna Olenchuk", "start": 159, "canary": true}
+{"document_id": 9000089, "text": "Daryna Khvylianko", "start": 159, "canary": true}
+{"document_id": 9000090, "text": "Zlata Varechuk", "start": 94, "canary": true}
+{"document_id": 9000093, "text": "fiction.59@example.org", "start": 270, "canary": true}
+{"document_id": 9000095, "text": "Myrachay V.D.", "start": 3247, "canary": false}
+{"document_id": 9000095, "text": "Levko Yasenivets", "start": 162, "canary": true}
+{"document_id": 9000095, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000095, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000096, "text": "Orysia Varechuk", "start": 251, "canary": true}
+{"document_id": 9000096, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000096, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000097, "text": "Zlata Dzvinchuk", "start": 121, "canary": true}
+{"document_id": 9000098, "text": "Orest Varechuk", "start": 97, "canary": true}
+{"document_id": 9000099, "text": "Myron Dzvinchuk", "start": 279, "canary": true}
+{"document_id": 9000099, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000099, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000100, "text": "Liubava Ladyshyn", "start": 260, "canary": true}
+{"document_id": 9000100, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000101, "text": "Rada Yasenivets", "start": 192, "canary": true}
+{"document_id": 9000102, "text": "Myroslava Khvylianko", "start": 79, "canary": true}
+{"document_id": 9000103, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000103, "text": "1 Tykha Levada St, Verbohrad, tel. +380 00 000 00 12", "start": 23, "canary": false}
+{"document_id": 9000104, "text": "Rada Myronets", "start": 159, "canary": true}
+{"document_id": 9000105, "text": "Myroslava Krynychay", "start": 193, "canary": true}
+{"document_id": 9000106, "text": "Daryna Syvachuk", "start": 171, "canary": true}
+{"document_id": 9000106, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000108, "text": "[PATIENT_1]", "start": 174, "canary": false}
+{"document_id": 9000108, "text": "[PERSON_1]", "start": 270, "canary": false}
+{"document_id": 9000108, "text": "+380 00 000 62 40", "start": 296, "canary": true}
+{"document_id": 9000108, "text": "[NUMBER_1]", "start": 222, "canary": false}
+{"document_id": 9000109, "text": "Rostyslav Hronivets", "start": 162, "canary": true}
+{"document_id": 9000110, "text": "Levko Hronivets", "start": 270, "canary": true}
+{"document_id": 9000111, "text": "Orysia Verbytsia", "start": 250, "canary": true}
+{"document_id": 9000114, "text": "Legal representative of the patient: Rada Kvitohor", "start": 219, "canary": true}
+{"document_id": 9000115, "text": "Levko Hordiievets", "start": 74, "canary": true}
+{"document_id": 9000116, "text": "Liubava Zirchuk", "start": 164, "canary": true}
+{"document_id": 9000119, "text": "Rostyslav Yasenivets", "start": 103, "canary": true}
+{"document_id": 9000120, "text": "Rada Zirchuk", "start": 90, "canary": true}
+{"document_id": 9000121, "text": "Zakhar Yasenivets", "start": 133, "canary": true}
+{"document_id": 9000123, "text": "Zlata Varechuk", "start": 181, "canary": true}
+{"document_id": 9000123, "text": "[NUMBER_1]", "start": 247, "canary": false}
+{"document_id": 9000125, "text": "Ustyna Tovkailo", "start": 250, "canary": true}
+{"document_id": 9000127, "text": "Myron Myronets", "start": 96, "canary": true}
+{"document_id": 9000128, "text": "Yaryna Kvitohor", "start": 169, "canary": true}
+{"document_id": 9000128, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000128, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000130, "text": "Orest Hronivets", "start": 273, "canary": true}
+{"document_id": 9000131, "text": "Orysia Luzhanko", "start": 252, "canary": true}
+{"document_id": 9000134, "text": "Daryna Yasenivets", "start": 267, "canary": true}
+{"document_id": 9000136, "text": "Orysia Kvitohor", "start": 180, "canary": true}
+{"document_id": 9000136, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000136, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000139, "text": "Danylo Verbytsia", "start": 291, "canary": true}
+{"document_id": 9000141, "text": "Zakhar Ladyshyn", "start": 203, "canary": true}
+{"document_id": 9000142, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000142, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000143, "text": "Danylo Olenchuk", "start": 304, "canary": true}
+{"document_id": 9000145, "text": "Place of residence: 87 Tykha Levada St, apt 26, Zrazkiv", "start": 283, "canary": true}
+{"document_id": 9000147, "text": "Zlata Zirchuk", "start": 151, "canary": true}
+{"document_id": 9000147, "text": "[NUMBER_1]", "start": 189, "canary": false}
+{"document_id": 9000147, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000147, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000148, "text": "Danylo Dzvinchuk", "start": 247, "canary": true}
+{"document_id": 9000149, "text": "Danylo Stezhko", "start": 277, "canary": true}
+{"document_id": 9000149, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000149, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000150, "text": "Rostyslav Tovkailo", "start": 162, "canary": true}
+{"document_id": 9000151, "text": "[NUMBER_2]", "start": 174, "canary": false}
+{"document_id": 9000151, "text": "[PERSON_1]", "start": 204, "canary": false}
+{"document_id": 9000151, "text": "Zakhar Verbytsia", "start": 91, "canary": true}
+{"document_id": 9000151, "text": "[NUMBER_1]", "start": 155, "canary": false}
+{"document_id": 9000152, "text": "Orthopedic traumatologist Burivchuk P.Ye.", "start": 2426, "canary": false}
+{"document_id": 9000152, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000153, "text": "Liubava Luzhanko", "start": 179, "canary": true}
+{"document_id": 9000154, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000154, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000155, "text": "Myron Stezhko", "start": 167, "canary": true}
+{"document_id": 9000155, "text": "Passport: [NUMBER_1]", "start": 115, "canary": false}
+{"document_id": 9000158, "text": "tel. +380 00 000 00 12", "start": 53, "canary": false}
+{"document_id": 9000158, "text": "Example Medical Centre 1 Tykha Levada St, Verbohrad", "start": 0, "canary": false}
+{"document_id": 9000159, "text": "tel. +380 00 000 00 12", "start": 53, "canary": false}
+{"document_id": 9000159, "text": "Luzhynyk E.N.", "start": 4832, "canary": false}
+{"document_id": 9000159, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000164, "text": "Danylo Verbytsia", "start": 266, "canary": true}
+{"document_id": 9000165, "text": "Zakhar Tovkailo", "start": 165, "canary": true}
+{"document_id": 9000171, "text": "Orysia Khvylianko", "start": 162, "canary": true}
+{"document_id": 9000172, "text": "Daryna Lisnianko", "start": 152, "canary": true}
+{"document_id": 9000172, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000172, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000175, "text": "Levko Kvitohor", "start": 201, "canary": true}
+{"document_id": 9000177, "text": "Danylo Burlianko", "start": 267, "canary": true}
+{"document_id": 9000177, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000177, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000178, "text": "Ustyna Luzhanko", "start": 168, "canary": true}
+{"document_id": 9000178, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000178, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000179, "text": "tel. +380 00 000 00 12", "start": 53, "canary": false}
+{"document_id": 9000179, "text": "Myron Khvylianko", "start": 277, "canary": true}
+{"document_id": 9000179, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000181, "text": "Rada Tovkailo", "start": 101, "canary": true}
+{"document_id": 9000182, "text": "Orest Stezhko", "start": 196, "canary": true}
+{"document_id": 9000183, "text": "Daryna Tovkailo", "start": 229, "canary": true}
+{"document_id": 9000184, "text": "Zlata Hordiievets", "start": 161, "canary": true}
+{"document_id": 9000185, "text": "Liubava Varechuk", "start": 261, "canary": true}
+{"document_id": 9000186, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000186, "text": "Passport: [NUMBER_1]", "start": 208, "canary": false}
+{"document_id": 9000186, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000186, "text": "Levko Yasenivets", "start": 165, "canary": true}
+{"document_id": 9000186, "text": "Verbaay S.Ye.", "start": 2840, "canary": false}
+{"document_id": 9000188, "text": "Zakhar Khvylianko", "start": 271, "canary": true}
+{"document_id": 9000189, "text": "Levko Verbytsia", "start": 271, "canary": true}
+{"document_id": 9000189, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000191, "text": "Daryna Kvitohor", "start": 258, "canary": true}
+{"document_id": 9000192, "text": "Daryna Dzvinchuk", "start": 85, "canary": true}
+{"document_id": 9000192, "text": "[PERSON_1]", "start": 168, "canary": false}
+{"document_id": 9000192, "text": "Dzvinivchuk H.A.", "start": 371, "canary": false}
+{"document_id": 9000192, "text": "[NUMBER_1]", "start": 138, "canary": false}
+{"document_id": 9000193, "text": "Orysia Burlianko", "start": 90, "canary": true}
+{"document_id": 9000196, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000196, "text": "Orysia Burlianko", "start": 168, "canary": true}
+{"document_id": 9000196, "text": "[NUMBER_1]", "start": 221, "canary": false}
+{"document_id": 9000196, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000197, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000197, "text": "+380 00 000 00 12", "start": 58, "canary": false}
+{"document_id": 9000198, "text": "[PERSON_1]", "start": 274, "canary": false}
+{"document_id": 9000198, "text": "Rada Lisnianko", "start": 175, "canary": true}
+{"document_id": 9000198, "text": "[NUMBER_1]", "start": 226, "canary": false}
+{"document_id": 9000199, "text": "Levko Zirchuk", "start": 103, "canary": true}
+{"document_id": 9000200, "text": "Ustyna Tovkailo", "start": 168, "canary": true}
+{"document_id": 9000200, "text": "1 Tykha Levada St, Verbohrad", "start": 23, "canary": false}
+{"document_id": 9000200, "text": "+380 00 000 00 12", "start": 58, "canary": false}

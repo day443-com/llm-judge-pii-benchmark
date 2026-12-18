@@ -1,0 +1,14 @@
+{
+ "docs": 200,
+ "docs_with_canary": 124,
+ "by_kind": {
+  "PERSON": 54,
+  "PATIENT": 56,
+  "RELATIVE": 2,
+  "NUMBER": 3,
+  "ADDRESS": 3,
+  "PHONE": 3,
+  "EMAIL": 3
+ },
+ "seed": 443
+}

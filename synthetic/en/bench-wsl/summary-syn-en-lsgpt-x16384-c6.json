@@ -1,0 +1,40 @@
+{
+ "tag": "syn-en-lsgpt-x16384-c6",
+ "model": "gpt-oss",
+ "reasoning": "low",
+ "url": "http://127.0.0.1:8090",
+ "concurrency": 6,
+ "docs": 200,
+ "requests": 211,
+ "errors": {},
+ "finish": {
+  "stop": 211
+ },
+ "wall_sec": 101.5,
+ "sec_per_doc": 0.507,
+ "docs_per_hour": 7097,
+ "prompt_tokens": 210526,
+ "completion_tokens": 24072,
+ "ttft_sec_median": 0.243,
+ "prefill_tok_s_median": 3630.877,
+ "decode_tok_s_median_per_stream": 44.806,
+ "canary_recall": 0.9113,
+ "canary_recall_ci95": [
+  0.8548,
+  0.9516
+ ],
+ "canary_by_kind": {
+  "ADDRESS": "1/3",
+  "EMAIL": "3/3",
+  "NUMBER": "3/3",
+  "PATIENT": "51/56",
+  "PERSON": "51/54",
+  "PHONE": "2/3",
+  "RELATIVE": "2/2"
+ },
+ "items_total": 254,
+ "items_not_verbatim": 1,
+ "findings_unique": 253,
+ "findings_non_canary": 140,
+ "docs_with_non_canary_findings": 69
+}

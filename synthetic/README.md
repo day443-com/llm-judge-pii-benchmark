@@ -43,5 +43,7 @@ phones, `@example.com`/`@example.org` e-mails, `ТЕСТ-` numbers) instead of `
 `python score_synthetic.py` reads `bench/summary-syn-*.json` and writes `bench/results.csv`: speed, recall without
 numbers (Wilson 95 % interval), number canaries and non-canary findings per stack. Raw model outputs
 (`bench/raw-syn-*.jsonl`) and findings (`bench/findings-syn-*.jsonl`) are kept next to them for inspection.
+`bench-wsl/` holds the same set run with every engine inside WSL2 (18.12, each stack at its WSL best point):
+`python score_synthetic.py bench-wsl`. The English parallel set is in `en/`.
 
-License: synthetic data, CC0.
+License: CC BY 4.0 (see `../LICENSE`).
